@@ -2,7 +2,7 @@
 
 ```
 ./configure
-make all
+make all -j8
 make check
 ```
 
