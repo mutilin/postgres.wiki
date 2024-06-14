@@ -41,3 +41,5 @@ Tests are failed with:
 ```
 Segmentation fault (core dumped)
 ```
+
+The solution is to build TSAN without `TSAN_CONTAINS_UBSAN`. Not sure, why UBSAN fails during parsing default options, but its disable (in `tsan_defs.h`) helps. 
